@@ -1,10 +1,11 @@
 {
-  "version": "1.3.0",
-  "pub_date": "2026-11-29T02:05:14Z",
+  "version": "1.30.0",
+  "displayVersion": "1.30",
+  "pub_date": "2026-11-29T11:57:24Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeFFjTUkwYTF4cE91MTRVYk9Zdm1mN1NjODBIWElBb1pvNk1nVjNkZVB1aTB5d1FMaGVFSTI4NExabU5qakMyRktIR0hIa0JxQnlsZ1FYeENmT2Y5NmxYMXJ0d3lZYUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE3OTE0CWZpbGU6U3BvdHR5LVNldHVwLmV4ZQl2ZXJzaW9uOjEuMy4wCktIWDBnODhUU0oyaUw3MGhyZWFhdjkzdDRJdXlMSlIvR3pRZUdHZmJja1ZMaVF4cE9ET0ZsaTFrRGFOUitEOXJiVmc3WlAxdk1ONVF2VUoxNk9nbURBPT0K",
-      "url": "https://github.com/rainbowcrvsh/spotty-updates/releases/download/v1.3.0/Spotty-Setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTeFFjTUkwYTF4cEhNdCtJeUQ3cGUrazByMEFwMm9Mc0U3UERSOXBhVEFMNFhZYmxrUllyY2FZVERmbE9vY2VjY24rV0FoS1hDcE9JdkNMSW9BRzdFZjFiTDN2Tm9jZ1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzNDQ0CWZpbGU6U3BvdHR5LVNldHVwLmV4ZQl2ZXJzaW9uOjEuMzAuMApsUzRoVkptREJrNGtjR3R4cGxlcUtMWFh0YmROaXArYlBIL1FQc1RtRGlJUE9qK2NhakVEVVB3MUp3bWgrM2gwTUFxbDd4bTFWZTJDTmtYRHB4YmhBZz09Cg==",
+      "url": "https://github.com/rainbowcrvsh/spotty-updates/releases/download/v1.30/Spotty-Setup.exe"
     }
   }
 }
