@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Spotty</title>
         <item>
-            <title>1.31</title>
-            <pubDate>Sun, 20 Dec 2026 09:05:04 +0300</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.31</sparkle:shortVersionString>
+            <title>1.32</title>
+            <pubDate>Sun, 20 Dec 2026 12:04:25 +0300</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.32</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/rainbowcrvsh/spotty-updates/releases/download/v1.31/Spotty-macOS-arm64.dmg" length="120976896" type="application/octet-stream" sparkle:edSignature="Gl5OFrXACm8WuPP1PUTVqFlcU0Er0bn3aqOze35OtNgPxmqXRN3UxmEkVIpc9gSXyc4XoUtQdKJFup+HMy0qAA=="></enclosure>
+            <enclosure url="https://github.com/rainbowcrvsh/spotty-updates/releases/download/v1.32/Spotty-macOS-arm64.dmg" length="120977920" type="application/octet-stream" sparkle:edSignature="iaaQC7TrCTpInMgmoxF6FIHeL2ot471TpAb4m3akDXOTRuJk8tJJdZRUa0kXNqB+pUEqQBrggBgAcqNRGttKBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: knpOGgpcHkgXylWrdddH8Xc5qxXWT+xeODP5VdLQNEyEQMN+RJ6cCOJnQ5gVg+q0pOeFuAbcmRCl77UmsHdnAg==
+edSignature: fiUuBFFnWkdAvXL0P+BitjcS6BKDwE7bv2T0t7QfYaZZEbWSsLNqeafN49AGdcFSnKnMfA66Cq+gqm6Y9zWUCA==
 length: 1132
 -->
